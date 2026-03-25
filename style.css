@@ -1,0 +1,102 @@
+
+.mod-achiev {
+	margin-top: -50px;
+}
+
+.mod-achiev .title {
+	font-size: 45px;
+	font-weight: 700;
+	line-height: 120%;
+}
+
+.mod-achiev .introtext {
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 150%;
+	color: #616161;
+	width: 49%;
+	margin-top: 15px;
+}
+
+.mod-achiev .item {
+	text-align: center;
+	padding: 0 20px;
+	margin-top: -30px;
+	position: relative;
+	z-index: 1;
+}
+
+/* .mod-achiev .item img {} */
+.mod-achiev .item .tag {
+	font-size: 24px;
+	font-weight: 700;
+	line-height: 135%;
+	padding: 7px 17px;
+	border-radius: 0px 50px 50px 20px;
+	background: #fff;
+	width: max-content;
+	margin: 0 auto;
+	box-shadow: 0px 0px 41px 8px rgba(0, 0, 0, 0.1);
+	margin-bottom: 10px;
+}
+
+.mod-achiev .item .subtitle {
+	margin-bottom: 10px;
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 125%;
+}
+
+.mod-achiev .item .year {
+	font-size: 14px;
+	font-weight: 400;
+	line-height: 125%;
+	color: #0C5ADB;
+}
+
+.mod-achiev .btn {
+	margin: 0 auto;
+}
+
+@media screen and (max-width: 1200px) {
+	.mod-achiev {
+		margin-top: 0;
+		padding-bottom: 50px;
+	}
+
+	.mod-achiev .title {
+		font-size: 30px;
+		margin-bottom: 15px;
+	}
+
+	.mod-achiev .introtext {
+		font-size: 14px;
+		margin-bottom: 40px;
+		width: 100%;
+	}
+
+	.mod-achiev .item .year {
+		text-align: left;
+	}
+
+	.mod-achiev .item .subtitle {
+		text-align: left;
+		margin-bottom: 16px;
+	}
+
+	.mod-achiev .item .tag {
+		margin: 0 0 20px -16px;
+	}
+
+	/* .mod-achiev .owl-carousel {margin-bottom: 140px;} */
+	.mod-achiev .owl-carousel .owl-nav {
+		max-width: 150px;
+		top: unset;
+		left: 22%;
+		bottom: -13%;
+	}
+
+	.mod-achiev .btn {
+		display: none;
+	}
+}
