@@ -1,6 +1,7 @@
-
 .mod-achiev {
 	margin-top: -50px;
+	padding-top: 180px;
+	padding-bottom: 80px;
 }
 
 .mod-achiev .title {
@@ -18,7 +19,41 @@
 	margin-top: 15px;
 }
 
-.mod-achiev .item {
+.achiev-slider-wrap {
+	overflow: visible;
+	width: 100%;
+	max-width: 100%;
+	position: relative;
+}
+
+.achiev-slider-achievement {
+	width: 100%;
+}
+
+.achiev-slider-achievement .owl-stage-outer {
+	overflow: visible;
+}
+
+.achiev-slider-achievement .owl-item {
+	opacity: 0.4;
+}
+
+.achiev-slider-achievement .owl-item.active {
+	opacity: 1;
+}
+
+.achiev-slider-achievement .news-item {
+	outline: none;
+}
+
+.achiev-slider-achievement img {
+	width: 100%;
+	height: auto;
+	border-radius: 12px;
+	display: block;
+}
+
+.achiev-slider-achievement .item {
 	text-align: center;
 	padding: 0 20px;
 	margin-top: -30px;
@@ -26,8 +61,7 @@
 	z-index: 1;
 }
 
-/* .mod-achiev .item img {} */
-.mod-achiev .item .tag {
+.achiev-slider-achievement .item .tag {
 	font-size: 24px;
 	font-weight: 700;
 	line-height: 135%;
@@ -40,23 +74,117 @@
 	margin-bottom: 10px;
 }
 
-.mod-achiev .item .subtitle {
+.achiev-slider-achievement .item .subtitle {
 	margin-bottom: 10px;
 	font-size: 14px;
 	font-weight: 400;
 	line-height: 125%;
 }
 
-.mod-achiev .item .year {
+.achiev-slider-achievement .item .year {
 	font-size: 14px;
 	font-weight: 400;
 	line-height: 125%;
 	color: #0C5ADB;
 }
 
-.mod-achiev .btn {
-	margin: 0 auto;
+/* Nav arrows */
+.achiev-slider-achievement .owl-nav {
+	position: absolute;
+	top: 38%;
+	left: 0;
+	right: 0;
+	transform: translateY(-50%);
+	display: flex;
+	justify-content: space-between;
+	pointer-events: none;
+	margin: 0;
+	z-index: 10;
+	height: 60px;
+	width: 60px;
 }
+
+.achiev-slider-achievement .owl-nav button {
+	pointer-events: all;
+	width: 40px;
+	height: 40px;
+	border-radius: 50% !important;
+	background: #fff !important;
+	box-shadow: 0 2px 12px rgba(0,0,0,0.12) !important;
+	display: flex !important;
+	align-items: center;
+	justify-content: center;
+	transition: box-shadow 0.2s;
+	position: relative;
+}
+
+.achiev-slider-achievement .owl-nav button:hover {
+	box-shadow: 0 4px 20px rgba(0,0,0,0.18) !important;
+}
+
+.achiev-slider-achievement .owl-nav button.owl-prev {
+	margin-left: -50px;
+}
+
+.achiev-slider-achievement .owl-nav button.owl-next {
+	margin-right: -50px;
+}
+
+.achiev-slider-achievement .owl-nav button span {
+	display: none;
+}
+
+/* Стрелка prev */
+.achiev-slider-achievement .owl-nav button.owl-prev::after {
+	content: '';
+	opacity: 1;
+	transition: .3s;
+	inset: 0;
+	margin: auto;
+	position: absolute;
+	background: center no-repeat url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIiIGhlaWdodD0iMjAiIHZpZXdCb3g9IjAgMCAxMiAyMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEwIDE4TDEuNzUgOS43NUwxMCAxLjUiIHN0cm9rZT0iIzBDNUFEQiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9zdmc+Cg==);
+	background-size: contain;
+	width: 12px;
+	height: 20px;
+}
+
+/* Стрелка next */
+.achiev-slider-achievement .owl-nav button.owl-next::after {
+	content: '';
+	opacity: 1;
+	transition: .3s;
+	transform: rotate(180deg);
+	inset: 0;
+	margin: auto;
+	position: absolute;
+	background: center no-repeat url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTIiIGhlaWdodD0iMjAiIHZpZXdCb3g9IjAgMCAxMiAyMCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEwIDE4TDEuNzUgOS43NUwxMCAxLjUiIHN0cm9rZT0iIzBDNUFEQiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPC9zdmc+Cg==);
+	background-size: contain;
+	width: 12px;
+	height: 20px;
+}
+
+/* Dots */
+.achiev-slider-achievement .owl-dots {
+	margin-top: 24px;
+	display: flex;
+	justify-content: center;
+	gap: 8px;
+}
+
+.achiev-slider-achievement .owl-dot span {
+	width: 10px !important;
+	height: 10px !important;
+	border-radius: 50% !important;
+	background: #D9D9D9 !important;
+	transition: background 0.2s !important;
+	margin: 0 !important;
+}
+
+.achiev-slider-achievement .owl-dot.active span {
+	background: #0C5ADB !important;
+}
+
+/* ===== RESPONSIVE ===== */
 
 @media screen and (max-width: 1200px) {
 	.mod-achiev {
@@ -74,29 +202,27 @@
 		margin-bottom: 40px;
 		width: 100%;
 	}
-
-	.mod-achiev .item .year {
-		text-align: left;
+	
+	.achiev-slider-achievement .owl-nav button.owl-prev {
+		margin-left: -30px;
 	}
-
-	.mod-achiev .item .subtitle {
-		text-align: left;
-		margin-bottom: 16px;
+	
+	.achiev-slider-achievement .owl-nav button.owl-next {
+		margin-right: -30px;
 	}
+}
 
-	.mod-achiev .item .tag {
-		margin: 0 0 20px -16px;
+@media screen and (max-width: 768px) {
+	.achiev-slider-achievement .owl-nav button.owl-prev {
+		margin-left: -20px;
 	}
-
-	/* .mod-achiev .owl-carousel {margin-bottom: 140px;} */
-	.mod-achiev .owl-carousel .owl-nav {
-		max-width: 150px;
-		top: unset;
-		left: 22%;
-		bottom: -13%;
+	
+	.achiev-slider-achievement .owl-nav button.owl-next {
+		margin-right: -20px;
 	}
-
-	.mod-achiev .btn {
-		display: none;
+	
+	.achiev-slider-achievement .owl-nav button {
+		width: 32px;
+		height: 32px;
 	}
 }
